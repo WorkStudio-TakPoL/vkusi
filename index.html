@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ВкусИ, кафе в Киржаче (демо-версия сайта)</title>
-<meta name="description" content="Демо-версия сайта кафе «ВкусИ»: меню с ценами, заказ через WhatsApp, адрес и часы работы.">
+<title>ВкусИ, кафе в Киржаче</title>
+<meta name="description" content="Кафе «ВкусИ» в Киржаче: меню с ценами, заказ через WhatsApp, адрес и часы работы.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://workstudio-takpol.github.io/vkusi/">
 <meta property="og:title" content="ВкусИ, кафе в Киржаче">
-<meta property="og:description" content="Демо-версия сайта: меню с ценами, заказ через WhatsApp, адрес и часы работы">
+<meta property="og:description" content="Меню с ценами, заказ через WhatsApp, адрес и часы работы">
 <meta property="og:image" content="https://workstudio-takpol.github.io/vkusi/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,12 +31,11 @@ a{color:inherit}:focus-visible{outline:3px solid var(--yolk);outline-offset:3px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 canvas{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s;pointer-events:none}canvas.on{opacity:1}
 h2{font:400 clamp(2.75rem,7.6vw,7rem)/.98 Dela,Impact,sans-serif;letter-spacing:-.035em}
-.demo{background:var(--ink);color:#f3cdd6;font-size:.875rem;line-height:1.4;padding:8px var(--pad);text-align:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:14px;background:var(--yolk);color:var(--ink);font-weight:700;text-decoration:none;text-align:center;transition:background-color .15s var(--e),transform .12s var(--e)}
 .btn:hover{background:#ffd866}.btn:active{transform:scale(.98)}
 .btn.q{background:rgba(42,7,18,.28);color:#fff}.btn.q:hover{background:rgba(42,7,18,.5)}
 
-.hero{position:relative;height:calc(100svh - 36px);min-height:600px;overflow:hidden;background:var(--rasp);cursor:pointer}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:var(--rasp);cursor:pointer}
 .hero header{position:relative;z-index:3;display:flex;align-items:center;gap:32px;padding:16px var(--pad)}
 .hero header a{text-decoration:none;font-weight:600;padding:12px 0}.hero nav{display:flex;gap:28px;margin-right:auto}.hero nav a:hover{color:var(--yolk)}
 .hero h1{position:absolute;z-index:0;left:calc(var(--pad) - .04em);top:clamp(68px,9.5vh,104px);font:400 min(18.2vw,32vh,calc(41.5vh - 104px))/.86 Dela,Impact,sans-serif;letter-spacing:-.055em;color:var(--yolk);white-space:nowrap}
@@ -94,11 +93,9 @@ footer{background:var(--ink);color:#e3bcc6;font-size:.9375rem;padding:32px var(-
 .no3d .shelf{display:none}
 @media(max-width:560px){.hero{min-height:548px}}
 main{overflow-x:clip}
-@media(max-width:560px){.hero{height:calc(100svh - 56px)}}
 </style>
 </head>
-<body>
-<p class="demo">Демо-версия, это неофициальный сайт. Цены и часы взяты с Яндекс Карт</p>
+<body data-shot="4200">
 <main>
 <div class="hero" data-hero>
   <h1 aria-label="ВкусИ, кафе в Киржаче"><span aria-hidden="true">Вкус и</span><span class="w" aria-hidden="true"><span id="word">вок</span></span></h1>
@@ -106,7 +103,7 @@ main{overflow-x:clip}
   <header><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#facts">Отзывы</a><a href="#where">Адрес</a></nav><a href="tel:+79066135020">+7 906 613-50-20</a></header>
   <div class="lead">
     <p>Современное кафе в&nbsp;Киржаче. Привезём сами или соберём с&nbsp;собой<span class="state" data-status></span></p>
-    <div class="act"><a class="btn" href="#menu">Собрать заказ</a><a class="btn q" href="tel:+79066135020">Позвонить</a></div>
+    <div class="act"><a data-main class="btn" href="#menu">Собрать заказ</a><a class="btn q" href="tel:+79066135020">Позвонить</a></div>
   </div>
 </div>
 
@@ -149,7 +146,7 @@ main{overflow-x:clip}
   <div class="map" data-map="https://yandex.ru/map-widget/v1/?ll=38.849085%2C56.150087&mode=search&oid=227768480035&ol=biz&z=17"></div>
 </section>
 </main>
-<footer><p>Демо-сайт подготовил Арсений, чтобы показать, как может выглядеть сайт кафе. Он не принадлежит «ВкусИ» и скрыт от поисковиков</p></footer>
+<footer><p>ВкусИ, кафе в Киржаче</p></footer>
 <div class="bar" data-bar id="bar"><a href="tel:+79066135020">Позвонить</a><a href="#menu" id="bara">Меню</a></div>
 <script defer src="assets/app.js"></script>
 </body>
